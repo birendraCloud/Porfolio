@@ -2,150 +2,224 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Birendra Giri - Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birendra Giri — Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Header -->
     <header>
-        <nav class="navbar">
-            <h2 class="logo">MyPortfolio</h2>
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#home" class="logo">Birendra<span>.</span></a>
 
-            <ul class="nav-links">
+            <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul id="nav-links" class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark mode">
+                        Dark
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main>
-
-        <!-- Home Section -->
+        <!-- Hero -->
         <section id="home" class="hero">
             <div class="hero-content">
-                <h1>Hello, I'm <span>Birendra Giri</span></h1>
-
-                <h2>Web Developer</h2>
-
-                <p>
-                    Welcome to my personal portfolio.
-                    I am passionate about web development
-                    and creating beautiful websites.
+                <p class="eyebrow">Computer Engineering · Lab Portfolio</p>
+                <h1>Hi, I'm <span>Birendra Giri</span></h1>
+                <p class="hero-sub">
+                    Building clean, responsive interfaces, practical web apps, and reliable
+                    backend fundamentals.
                 </p>
-
-                <a href="#contact" class="btn">
-                    Contact Me
-                </a>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn">View Projects</a>
+                    <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                </div>
+                <div class="hero-meta">
+                    <span>Kathmandu, Nepal</span>
+                    <span>·</span>
+                    <span>HTML · CSS · JS · Python</span>
+                </div>
             </div>
 
             <div class="hero-image">
-                <img
-                    src="https://placehold.co/300x300/2563eb/ffffff?text=Your+Photo"
-                    alt="Birendra Giri profile photo">
+               <img
+    src="8f230010-64fa-4d0c-b296-278678b7fb15.jpg"
+    alt="Birendra Giri profile photo"
+    class="avatar-oval"
+>
+
             </div>
         </section>
 
-        <!-- About Section -->
+        <!-- About -->
         <section id="about" class="section">
-            <h2>About Me</h2>
-
-            <p>
-                I am a student interested in web development
-                and programming. I enjoy learning HTML, CSS,
-                JavaScript and modern web technologies.
-                My goal is to become a professional web developer.
+            <div class="section-head">
+                <p class="eyebrow">Profile</p>
+                <h2>About Me</h2>
+            </div>
+            <p class="about-text">
+                I am a computer engineering student focused on web development, structured problem
+                solving, and software architecture. This page is an updated lab submission
+                demonstrating semantic HTML, responsive CSS Grid/Flexbox, accessible focus states,
+                and lightweight client-side interactivity.
             </p>
         </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section">
-            <h2>My Skills</h2>
-
+        <!-- Skills -->
+        <section id="skills" class="section section-alt">
+            <div class="section-head">
+                <p class="eyebrow">Core Stack</p>
+                <h2>My Skills</h2>
+            </div>
             <div class="skills-container">
                 <article class="skill-card">
-                    <h3>HTML5</h3>
-                    <p>Web page structure</p>
+                    <div class="card-top">
+                        <h3>HTML5</h3>
+                        <span class="level">Core</span>
+                    </div>
+                    <p>Semantic structure, landmarks, forms, and accessibility.</p>
                 </article>
-
                 <article class="skill-card">
-                    <h3>CSS3</h3>
-                    <p>Web page styling</p>
+                    <div class="card-top">
+                        <h3>CSS3</h3>
+                        <span class="level">Core</span>
+                    </div>
+                    <p>Custom properties, Grid, Flexbox, and fluid breakpoints.</p>
                 </article>
-
                 <article class="skill-card">
-                    <h3>JavaScript</h3>
-                    <p>Interactive websites</p>
+                    <div class="card-top">
+                        <h3>JavaScript</h3>
+                        <span class="level">Growing</span>
+                    </div>
+                    <p>DOM manipulation, state toggles, and interactive UI.</p>
                 </article>
-
                 <article class="skill-card">
-                    <h3>Python</h3>
-                    <p>Programming</p>
+                    <div class="card-top">
+                        <h3>Python</h3>
+                        <span class="level">Solid</span>
+                    </div>
+                    <p>Scripting, OOP, algorithms, and backend foundations.</p>
                 </article>
             </div>
         </section>
 
-        <!-- Projects Section -->
+        <!-- Projects -->
         <section id="projects" class="section">
-            <h2>My Projects</h2>
-
+            <div class="section-head">
+                <p class="eyebrow">Lab &amp; Personal Work</p>
+                <h2>My Projects</h2>
+            </div>
             <div class="projects-container">
-
                 <article class="project-card">
+                    <span class="tag">HTML · CSS · JS</span>
                     <h3>Portfolio Website</h3>
-                    <p>
-                        A responsive personal portfolio
-                        built using HTML and CSS.
-                    </p>
+                    <p>Responsive personal portfolio with theme switching, mobile navigation, and semantic layout.</p>
                 </article>
-
                 <article class="project-card">
+                    <span class="tag">JavaScript</span>
                     <h3>To-Do List</h3>
-                    <p>
-                        A task management application
-                        using JavaScript.
-                    </p>
+                    <p>Task manager supporting creation, completion states, filtering, and clean UI feedback.</p>
                 </article>
-
                 <article class="project-card">
+                    <span class="tag">Python · Django</span>
                     <h3>Library System</h3>
-                    <p>
-                        A library management application
-                        developed using Django.
-                    </p>
+                    <p>Book catalog and borrowing workflow prototype built with relational models.</p>
                 </article>
-
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section">
-            <h2>Contact Me</h2>
-            <p>Email: birendragiri@example.com</p>
-            <p>Phone: +977-9800000000</p>
-            <a href="mailto:birendragiri@example.com"
-               class="btn">
-                Send Email
-            </a>
+        <!-- Contact -->
+        <section id="contact" class="section section-alt">
+            <div class="section-head">
+                <p class="eyebrow">Reach Out</p>
+                <h2>Contact Me</h2>
+            </div>
+            <div class="contact-card">
+                <p><strong>Email:</strong> <span id="email-text">giribirendra373@gmail.com</span></p>
+                <p><strong>Phone:</strong> 9768894962</p>
+                <div class="contact-actions">
+                    <a href="mailto:giribirendra373@gmail.com" class="btn">Send Email</a>
+                    <button id="copy-email" class="btn btn-ghost" type="button">Copy Email</button>
+                </div>
+                <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+            </div>
         </section>
-
     </main>
 
-    <!-- Footer -->
     <footer>
-        <p>
-            &copy; 2026 Birendra Giri.
-            All Rights Reserved.
-        </p>
+        <p>&copy; 2026 Birendra Giri · Web Lab Submission</p>
     </footer>
 
+    <script>
+        // Theme toggle with persistence
+        const root = document.documentElement;
+        const themeBtn = document.getElementById("theme-toggle");
+        const savedTheme = localStorage.getItem("portfolio-theme");
+
+        function applyTheme(theme) {
+            if (theme === "dark") {
+                root.setAttribute("data-theme", "dark");
+                themeBtn.textContent = "Light";
+                themeBtn.setAttribute("aria-label", "Switch to light mode");
+            } else {
+                root.removeAttribute("data-theme");
+                themeBtn.textContent = "Dark";
+                themeBtn.setAttribute("aria-label", "Switch to dark mode");
+            }
+        }
+
+        applyTheme(savedTheme);
+
+        themeBtn.addEventListener("click", () => {
+            const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+            localStorage.setItem("portfolio-theme", next);
+            applyTheme(next);
+        });
+
+        // Mobile nav toggle
+        const navToggle = document.querySelector(".nav-toggle");
+        const navLinks = document.getElementById("nav-links");
+
+        navToggle.addEventListener("click", () => {
+            const open = navLinks.classList.toggle("open");
+            navToggle.setAttribute("aria-expanded", String(open));
+        });
+
+        navLinks.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("open");
+                navToggle.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        // Copy email helper
+        const copyBtn = document.getElementById("copy-email");
+        const emailText = document.getElementById("email-text").textContent.trim();
+        const copyStatus = document.getElementById("copy-status");
+
+        copyBtn.addEventListener("click", async () => {
+            try {
+                await navigator.clipboard.writeText(emailText);
+                copyStatus.textContent = "Email copied to clipboard.";
+            } catch {
+                copyStatus.textContent = "Copy unavailable here—use Send Email.";
+            }
+        });
+    </script>
 </body>
 </html>
